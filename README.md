@@ -1,6 +1,6 @@
 # Mohammednaeem Patel
 
-Software Engineering Technology – AI student and Mathematics Peer Tutor.
+Software Engineering Technology – AI student and Mathematics Tutor.
 
 Interested in deep learning, mathematics, numerical computation, and computational systems. I enjoy implementing things from scratch to understand their underlying mathematical and computational foundations.
 
