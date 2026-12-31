@@ -4,7 +4,7 @@
 
 Interested in deep learning, mathematics, numerical computation, and computational systems. I enjoy implementing things from scratch to understand their underlying mathematical and computational foundations.
 
-[Portfolio](https://mnptl.com) · [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:monaeem0112@gmail.com)
+[Portfolio](https://mnptl.com) · [LinkedIn](https://www.linkedin.com/in/mohammednaeemp/) · [Email](mailto:monaeem0112@gmail.com)
 
 ## Technical Skills
 
