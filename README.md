@@ -1,16 +1,36 @@
-## Hi there 👋
+# Mohammednaeem Patel
 
-<!--
-**1themn/1themn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering Technology – AI student and Mathematics Peer Tutor.
 
-Here are some ideas to get you started:
+Interested in deep learning, mathematics, numerical computation, and computational systems. I enjoy implementing things from scratch to understand their underlying mathematical and computational foundations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://mnptl.com) · [LinkedIn](YOUR_LINKEDIN_URL) · [Email](mailto:monaeem0112@gmail.com)
+
+## Technical Skills
+
+**Programming Languages**  
+Python, Java, C#, SQL, Bash
+
+**Deep Learning & Machine Learning**  
+PyTorch, TensorFlow, scikit-learn, Neural Networks, Automatic Differentiation, Backpropagation, Transformers, Language Modeling
+
+**Mathematics & Numerical Computing**  
+NumPy, SciPy, SymPy, Linear Algebra, Calculus, Probability & Statistics, Numerical Computation
+
+**Computer Science**  
+Data Structures & Algorithms, Computational Graphs, Operating Systems, Object-Oriented Programming
+
+**Software Engineering**  
+Linux/Unix, Git, Docker, Performance Optimization, Benchmarking, Debugging
+
+## Interests
+
+- Deep Learning & Neural Network Internals
+- Mathematical & Computational Systems
+- High-Performance Computing
+- Technical Writing
+
+---
+
+[Personal Website & Technical Blogs](https://mnptl.com/#writing)
+
